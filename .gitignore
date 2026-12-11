@@ -1,0 +1,18 @@
+# Python / LPR
+.venv/
+__pycache__/
+*.py[cod]
+debug_frame.jpg
+
+# Frontend (Vite / React)
+node_modules/
+front/dist/
+
+# Backend (Java / Maven / IDE)
+scava/target/
+scava/.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
